@@ -85,4 +85,4 @@ axios.get(`http://unifi/:foo`, {
 // will produce url : http://unifi/bar
 ```
 
-To see some examples and corresponding configurations, you can read tests files : [unifios](https://github.com/thib3113/unifi-client/blob/main/tests/mocks/unifios-urls.json) / [non unifios](https://github.com/thib3113/unifi-client/blob/main/tests/mocks/not-unifios-urls.json)
+To see some examples and corresponding configurations, you can read tests files : [unifios](https://github.com/thib3113/unifi-client/tree/main/tests/datas/urlBuilder/unifios-urls.json) / [non unifios](https://github.com/thib3113/unifi-client/tree/main/tests/datas/urlBuilder/not-unifios-urls.json)
