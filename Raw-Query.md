@@ -61,6 +61,16 @@ It Change some little things :
 
 The current site to use, is will prefix the url with `/s/<site>` or `/site/<site>`
 
+### proxyNamespace
+
+The current namespace used by the proxy . Corresponding to the "app" in general, things like : 
+
+ - network
+ - access
+ - led
+
+Full list [here](https://thib3113.github.io/unifi-client/enums/EProxyNamespaces.html)
+
 ### apiPart
 
 this option took multiple parameters : 
